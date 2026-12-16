@@ -1,0 +1,1 @@
+{"name":"jenbi-price-tracker","private":true,"type":"module","scripts":{"track":"node track.mjs"},"dependencies":{"playwright":"^1.51.0"}}
