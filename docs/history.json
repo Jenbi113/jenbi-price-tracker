@@ -733,5 +733,40 @@
         "price": 99.88
       }
     ]
+  },
+  {
+    "time": "2026-12-26T20:36:50.656Z",
+    "products": [
+      {
+        "id": "3043204",
+        "name": "Intel Core i7-14700K, 8P+12E/28T, 3.40-5.60GHz, tray",
+        "url": "https://geizhals.eu/intel-core-i7-14700k-cm8071504820721-a3043204.html",
+        "price": 334
+      },
+      {
+        "id": "2724586",
+        "name": "Patriot Viper VENOM UDIMM 32GB Kit, DDR5-6000, CL36-36-36-76",
+        "url": "https://geizhals.eu/patriot-viper-venom-dimm-kit-32gb-pvv532g600c36k-a2724586.html",
+        "price": 529
+      },
+      {
+        "id": "3430251",
+        "name": "ASUS Prime Radeon RX 9070 XT OC, PRIME-RX9070XT-O16G, 16GB GDDR6, HDMI, 3x DP",
+        "url": "https://geizhals.eu/asus-prime-radeon-rx-9070-xt-oc-a3430251.html",
+        "price": 1035
+      },
+      {
+        "id": "3562786",
+        "name": "GIGABYTE B760 Gaming X GEN5 (Intel 1700)",
+        "url": "https://geizhals.eu/gigabyte-b760-gaming-x-gen5-a3562786.html",
+        "price": 116.82
+      },
+      {
+        "id": "3346932",
+        "name": "be quiet! Pure Power 12 850W, ATX 3.1",
+        "url": "https://geizhals.eu/be-quiet-pure-power-12-850w-atx-3-1-bp004eu-a3346932.html",
+        "price": 99.88
+      }
+    ]
   }
 ]
